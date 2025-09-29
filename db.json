@@ -1,0 +1,276 @@
+{
+  "favorites": [
+    {
+      "id": 3,
+      "name": "venusaur",
+      "sprites": {
+        "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/3.png"
+      },
+      "types": [
+        {
+          "slot": 1,
+          "type": {
+            "name": "grass",
+            "url": "https://pokeapi.co/api/v2/type/12/"
+          }
+        },
+        {
+          "slot": 2,
+          "type": {
+            "name": "poison",
+            "url": "https://pokeapi.co/api/v2/type/4/"
+          }
+        }
+      ]
+    }
+  ],
+  "teams": [
+    {
+      "id": "1745423621554",
+      "name": "adgf",
+      "pokemon": [
+        {
+          "id": 4,
+          "name": "charmander",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
+          "types": [
+            "fire"
+          ],
+          "level": 72,
+          "hp": 39,
+          "attack": 52,
+          "defense": 43,
+          "spAttack": 60,
+          "spDefense": 50,
+          "speed": 65,
+          "moves": [
+            {
+              "name": "smokescreen",
+              "url": "https://pokeapi.co/api/v2/move/108/"
+            },
+            {
+              "name": "flare-blitz",
+              "url": "https://pokeapi.co/api/v2/move/394/"
+            },
+            {
+              "name": "scary-face",
+              "url": "https://pokeapi.co/api/v2/move/184/"
+            },
+            {
+              "name": "metal-claw",
+              "url": "https://pokeapi.co/api/v2/move/232/"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "name": "bulbasaur",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png",
+          "types": [
+            "grass",
+            "poison"
+          ],
+          "level": 80,
+          "hp": 45,
+          "attack": 49,
+          "defense": 49,
+          "spAttack": 65,
+          "spDefense": 65,
+          "speed": 45,
+          "moves": [
+            {
+              "name": "growth",
+              "url": "https://pokeapi.co/api/v2/move/74/"
+            },
+            {
+              "name": "razor-leaf",
+              "url": "https://pokeapi.co/api/v2/move/75/"
+            },
+            {
+              "name": "tackle",
+              "url": "https://pokeapi.co/api/v2/move/33/"
+            },
+            {
+              "name": "seed-bomb",
+              "url": "https://pokeapi.co/api/v2/move/402/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1745424792863",
+      "name": "asar",
+      "pokemon": [
+        {
+          "id": 11,
+          "name": "metapod",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/11.png",
+          "types": [
+            "bug"
+          ],
+          "level": 67,
+          "hp": 50,
+          "attack": 20,
+          "defense": 55,
+          "spAttack": 25,
+          "spDefense": 25,
+          "speed": 30,
+          "moves": [
+            {
+              "name": "harden",
+              "url": "https://pokeapi.co/api/v2/move/106/"
+            }
+          ]
+        },
+        {
+          "id": 140,
+          "name": "kabuto",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/140.png",
+          "types": [
+            "rock",
+            "water"
+          ],
+          "level": 50,
+          "hp": 30,
+          "attack": 80,
+          "defense": 90,
+          "spAttack": 55,
+          "spDefense": 45,
+          "speed": 55,
+          "moves": [
+            {
+              "name": "mud-shot",
+              "url": "https://pokeapi.co/api/v2/move/341/"
+            },
+            {
+              "name": "hydro-pump",
+              "url": "https://pokeapi.co/api/v2/move/56/"
+            },
+            {
+              "name": "leech-life",
+              "url": "https://pokeapi.co/api/v2/move/141/"
+            },
+            {
+              "name": "scratch",
+              "url": "https://pokeapi.co/api/v2/move/10/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "battles": [
+    {
+      "id": 1745472669219,
+      "date": "2025-04-24T05:31:09.219Z",
+      "type": "1v1",
+      "player": {
+        "pokemon": "kabuto",
+        "id": 140,
+        "hp": 14
+      },
+      "opponent": {
+        "pokemon": "seel",
+        "id": 86,
+        "hp": 71
+      },
+      "result": "player",
+      "difficulty": "normal"
+    },
+    {
+      "id": 1745472688163,
+      "date": "2025-04-24T05:31:28.163Z",
+      "type": "team",
+      "player": {
+        "pokemon": "metapod",
+        "id": 11,
+        "hp": 1,
+        "teamSize": 2
+      },
+      "opponent": {
+        "pokemon": "ivysaur",
+        "id": 2,
+        "hp": 2,
+        "teamSize": 2
+      },
+      "result": "opponent",
+      "difficulty": "normal",
+      "teamDetails": {
+        "playerTeam": {
+          "name": "asar",
+          "pokemon": [
+            {
+              "id": 11,
+              "name": "metapod"
+            },
+            {
+              "id": 140,
+              "name": "kabuto"
+            }
+          ]
+        },
+        "opponentTeam": {
+          "name": "Stellar Dragons",
+          "pokemon": [
+            {
+              "id": 2,
+              "name": "ivysaur"
+            },
+            {
+              "id": 83,
+              "name": "farfetchd"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 1745472700953,
+      "date": "2025-04-24T05:31:40.953Z",
+      "type": "team",
+      "player": {
+        "pokemon": "charmander",
+        "id": 4,
+        "hp": 1,
+        "teamSize": 2
+      },
+      "opponent": {
+        "pokemon": "charmeleon",
+        "id": 5,
+        "hp": 2,
+        "teamSize": 2
+      },
+      "result": "opponent",
+      "difficulty": "normal",
+      "teamDetails": {
+        "playerTeam": {
+          "name": "adgf",
+          "pokemon": [
+            {
+              "id": 4,
+              "name": "charmander"
+            },
+            {
+              "id": 1,
+              "name": "bulbasaur"
+            }
+          ]
+        },
+        "opponentTeam": {
+          "name": "Shadow Champions",
+          "pokemon": [
+            {
+              "id": 5,
+              "name": "charmeleon"
+            },
+            {
+              "id": 137,
+              "name": "porygon"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
